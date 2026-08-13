@@ -1,0 +1,107 @@
+[
+  {
+    "title": "The Matrix",
+    "year": 1999,
+    "director": "Lana Wachowski, Lilly Wachowski",
+    "genre": ["Sci-Fi", "Action"],
+    "plot": "A hacker named Neo discovers that reality is a simulation controlled by machines, and joins a rebellion led by Morpheus to free humanity."
+  },
+  {
+    "title": "Inception",
+    "year": 2010,
+    "director": "Christopher Nolan",
+    "genre": ["Sci-Fi", "Thriller"],
+    "plot": "A thief who steals secrets through dream-sharing technology is offered a chance to have his criminal history erased if he can plant an idea in a target's mind."
+  },
+  {
+    "title": "Parasite",
+    "year": 2019,
+    "director": "Bong Joon-ho",
+    "genre": ["Drama", "Thriller"],
+    "plot": "The poor Kim family schemes to become employed by the wealthy Park family, gradually infiltrating their household with disastrous consequences."
+  },
+  {
+    "title": "The Godfather",
+    "year": 1972,
+    "director": "Francis Ford Coppola",
+    "genre": ["Crime", "Drama"],
+    "plot": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son Michael."
+  },
+  {
+    "title": "Spirited Away",
+    "year": 2001,
+    "director": "Hayao Miyazaki",
+    "genre": ["Animation", "Fantasy"],
+    "plot": "A young girl wanders into a world ruled by gods and witches, where humans are turned into animals, and must work in a bathhouse to free her parents."
+  },
+  {
+    "title": "Interstellar",
+    "year": 2014,
+    "director": "Christopher Nolan",
+    "genre": ["Sci-Fi", "Drama"],
+    "plot": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival as Earth becomes uninhabitable."
+  },
+  {
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "director": "Quentin Tarantino",
+    "genre": ["Crime", "Drama"],
+    "plot": "The lives of two mob hitmen, a boxer, a gangster's wife, and a pair of diner bandits intertwine in four tales of violence and redemption."
+  },
+  {
+    "title": "The Dark Knight",
+    "year": 2008,
+    "director": "Christopher Nolan",
+    "genre": ["Action", "Crime"],
+    "plot": "Batman must accept one of the greatest psychological and physical tests when the Joker unleashes chaos upon Gotham City."
+  },
+  {
+    "title": "Whiplash",
+    "year": 2014,
+    "director": "Damien Chazelle",
+    "genre": ["Drama", "Music"],
+    "plot": "A young jazz drummer enrolls at a cutthroat music conservatory where his instructor will stop at nothing to realize his potential."
+  },
+  {
+    "title": "Get Out",
+    "year": 2017,
+    "director": "Jordan Peele",
+    "genre": ["Horror", "Mystery"],
+    "plot": "A young African-American man visits his white girlfriend's family estate, where he uncovers a disturbing secret."
+  },
+  {
+    "title": "Coco",
+    "year": 2017,
+    "director": "Lee Unkrich, Adrian Molina",
+    "genre": ["Animation", "Family"],
+    "plot": "A young boy is accidentally transported to the Land of the Dead, where he seeks the help of his deceased musician great-great-grandfather."
+  },
+  {
+    "title": "Mad Max: Fury Road",
+    "year": 2015,
+    "director": "George Miller",
+    "genre": ["Action", "Adventure"],
+    "plot": "In a post-apocalyptic wasteland, Max joins forces with Furiosa to flee a tyrannical warlord and his army in an armored truck."
+  },
+  {
+    "title": "Everything Everywhere All at Once",
+    "year": 2022,
+    "director": "Daniel Kwan, Daniel Scheinert",
+    "genre": ["Sci-Fi", "Comedy"],
+    "plot": "An overwhelmed laundromat owner is swept into an adventure connecting her to parallel universes to prevent a multiversal threat."
+  },
+  {
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "director": "Frank Darabont",
+    "genre": ["Drama"],
+    "plot": "A banker wrongly convicted of murder forms a friendship with a fellow inmate over decades in prison, holding onto hope."
+  },
+  {
+    "title": "Arrival",
+    "year": 2016,
+    "director": "Denis Villeneuve",
+    "genre": ["Sci-Fi", "Drama"],
+    "plot": "A linguist is recruited by the military to communicate with alien visitors after twelve mysterious spacecraft land around the world."
+  }
+]

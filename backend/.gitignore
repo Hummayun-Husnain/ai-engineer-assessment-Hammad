@@ -1,0 +1,9 @@
+# Virtual environment
+venv/
+.venv
+
+# Testing
+.pytest_cache/
+
+# Environment
+.env

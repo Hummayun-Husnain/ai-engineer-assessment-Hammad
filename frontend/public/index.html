@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Superhero & Movie Assistant</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Superhero &amp; Movie Assistant</h1>
+      <p>Ask about comic-book characters, films in the demo dataset, or both.</p>
+    </header>
+
+    <main id="chat" class="chat" aria-live="polite"></main>
+
+    <form id="ask-form" class="ask-form">
+      <input
+        id="question-input"
+        type="text"
+        placeholder="e.g. Who is Batman, and is he in The Dark Knight?"
+        maxlength="1000"
+        autocomplete="off"
+        required
+      />
+      <button id="send-btn" type="submit">Ask</button>
+    </form>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>
