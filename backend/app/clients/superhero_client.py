@@ -1,9 +1,3 @@
-"""
-Thin wrapper around the Superhero API (superheroapi.com).
-Kept separate from the routing/LLM logic so it can be unit tested in
-isolation with a mocked HTTP layer, and so the tool-calling layer doesn't
-need to know about HTTP status codes or the API's response shape.
-"""
 import httpx
 
 from app.config import SUPERHERO_API_TOKEN, SUPERHERO_API_URL, REQUEST_TIMEOUT_SECONDS
@@ -14,19 +8,6 @@ class SuperheroAPIError(Exception):
 
 
 async def search_superhero(name: str) -> dict:
-    """
-    Look up a superhero by name.
-
-    Returns a dict:
-      {"found": True, "results": [ {name, full_name, publisher, powerstats, ...}, ... ]}
-    or
-      {"found": False, "results": []}
-
-    Raises SuperheroAPIError only for actual transport/auth failures --
-    "character not found" is a normal, expected outcome and is NOT an
-    error, so the LLM can react to it gracefully instead of the request
-    500ing.
-    """
     if not SUPERHERO_API_TOKEN:
         raise SuperheroAPIError("SUPERHERO_API_TOKEN is not configured")
 

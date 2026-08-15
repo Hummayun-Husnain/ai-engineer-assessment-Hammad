@@ -1,8 +1,3 @@
-"""
-Thin wrapper around Groq's chat completions endpoint. Groq's API is
-OpenAI-compatible, so this is a plain httpx POST rather than pulling in a
-whole SDK for one endpoint -- fewer dependencies, easier to mock in tests.
-"""
 import httpx
 
 from app.config import GROQ_API_KEY, GROQ_API_URL, GROQ_MODEL, REQUEST_TIMEOUT_SECONDS
@@ -11,13 +6,7 @@ from app.config import GROQ_API_KEY, GROQ_API_URL, GROQ_MODEL, REQUEST_TIMEOUT_S
 class GroqAPIError(Exception):
     """Raised when the Groq API call fails (network, auth, 5xx, bad response)."""
 
-
 async def chat_completion(messages: list[dict], tools: list[dict] | None = None) -> dict:
-    """
-    Call Groq's /chat/completions endpoint and return the first choice's
-    message as a dict, e.g.:
-      {"role": "assistant", "content": "...", "tool_calls": [...] }
-    """
     if not GROQ_API_KEY:
         raise GroqAPIError("GROQ_API_KEY is not configured")
 

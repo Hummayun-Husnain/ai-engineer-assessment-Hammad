@@ -1,16 +1,3 @@
-"""
-Defines the two tools the LLM can choose to call (OpenAI-style function
-schemas) and dispatches an actual tool_call to the right local function.
-
-This is the core design decision of the assessment: instead of writing a
-hand-rolled keyword classifier to decide "is this a superhero question or
-a movie question", the LLM itself decides which source(s) it needs by
-choosing to call zero, one, or both tools -- which is exactly what the
-brief asks for ("figure out what the question is about and use the right
-source - or both"). The tradeoff is an extra model round trip vs. a
-regex/keyword classifier; documented here because it's the kind of thing
-worth being able to explain in the interview.
-"""
 from app.clients.superhero_client import search_superhero, SuperheroAPIError
 from app.services.movie_search import search_movies
 from app.schemas import Source
@@ -64,13 +51,6 @@ TOOL_SCHEMAS = [
 
 
 async def execute_tool_call(name: str, arguments: dict) -> tuple[str, Source]:
-    """
-    Run the named tool and return (result_text_for_llm, Source).
-    Errors from underlying clients are caught and turned into a result
-    string the LLM can react to ("not found", "unavailable") rather than
-    blowing up the whole request -- a partial answer is more useful than
-    a 500 when only one of two sources is down.
-    """
     if name == "search_superhero":
         hero_name = arguments.get("name", "")
         try:

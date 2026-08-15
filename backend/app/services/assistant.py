@@ -1,17 +1,3 @@
-"""
-Orchestrates a single /ask request:
-  1. Send the question to Groq along with the two available tools.
-  2. If the model requests tool call(s), execute them locally.
-  3. Send the tool results back to the model for a final natural-language
-     answer.
-  4. Return the answer plus a de-duplicated list of sources actually used.
-
-Capped at one round of tool calls (not an open-ended agent loop) -- for a
-two-tool, single-turn Q&A endpoint an unbounded loop adds latency and
-failure surface without adding capability. If the model asks for tools
-again after that, we just answer with whatever we have rather than
-looping indefinitely.
-"""
 import json
 
 from app.clients.groq_client import chat_completion, GroqAPIError

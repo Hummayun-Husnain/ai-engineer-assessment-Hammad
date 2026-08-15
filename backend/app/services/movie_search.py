@@ -1,12 +1,3 @@
-"""
-Simple keyword-overlap retrieval over the local movie dataset.
-
-Deliberately NOT a vector search / embeddings setup: the dataset is 15
-records, so a full RAG pipeline would be over-engineering for the scope of
-this assessment. This is the documented tradeoff -- an embeddings-based
-retriever (e.g. pgvector, FAISS) is the obvious next step if the dataset
-grew past a few hundred entries.
-"""
 import json
 import re
 from pathlib import Path
@@ -33,12 +24,6 @@ def _tokenize(text: str) -> set[str]:
 
 
 def search_movies(query: str, top_k: int = 2) -> list[dict]:
-    """
-    Score every movie by token overlap between the query and
-    (title + director + genres + plot), return the top_k matches.
-    Returns [] if nothing scores above zero -- callers should treat that
-    as "not found in the dataset", not an error.
-    """
     query_tokens = _tokenize(query)
     if not query_tokens:
         return []
