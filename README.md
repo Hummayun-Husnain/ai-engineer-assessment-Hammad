@@ -36,7 +36,7 @@ python3 -m venv venv
 venv/Scripts/activate
 pip install -r requirements.txt
 cp .env.example .env            # then fill in GROQ_API_KEY and SUPERHERO_API_TOKEN
-uvicorn app.main:app --reload --port 8000
+python -m uvicorn app.main:app --reload --port 8000
 ```
 Backend now runs at `http://localhost:8000`.
 

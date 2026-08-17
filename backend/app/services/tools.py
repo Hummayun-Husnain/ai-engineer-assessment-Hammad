@@ -65,9 +65,12 @@ async def execute_tool_call(name: str, arguments: dict) -> tuple[str, Source]:
                 f"No superhero found matching '{hero_name}'.",
                 Source(type="superhero_api", detail=f"{hero_name} (not found)"),
             )
+
+        matched_name = result.get("matched_name") or hero_name
+        detail = matched_name if matched_name == hero_name else f"{matched_name} (queried as '{hero_name}')"
         return (
             str(result["results"]),
-            Source(type="superhero_api", detail=hero_name),
+            Source(type="superhero_api", detail=detail),
         )
 
     if name == "search_movies":
